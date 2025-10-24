@@ -1,0 +1,27 @@
+{
+  "currency": "INR",
+  "monthly_income_range": "200000-500000",
+  "detail_level": "comprehensive",
+  "risk_tolerance": "aggressive",
+  "analysis_frequency": "monthly",
+  "priority_categories": [
+    "housing",
+    "food",
+    "savings"
+  ],
+  "flexible_categories": [
+    "entertainment",
+    "shopping"
+  ],
+  "savings_goal_percentage": 40.0,
+  "emergency_fund_months": 6,
+  "debt_payoff_priority": true,
+  "notification_frequency": "monthly",
+  "preferred_format": "detailed_report",
+  "language_preference": "english",
+  "include_investment_advice": true,
+  "include_tax_considerations": true,
+  "include_retirement_planning": true,
+  "custom_budget_rules": [],
+  "excluded_categories": []
+}
